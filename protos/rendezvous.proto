@@ -116,6 +116,7 @@ message RegisterPk {
   bytes pk = 3;
   string old_id = 4;
   bool no_register_device = 5;
+  string qingtui_token = 6;
 }
 
 message RegisterPkResponse {
@@ -128,6 +129,7 @@ message RegisterPkResponse {
     NOT_SUPPORT = 6;
     SERVER_ERROR = 7;
     NOT_DEPLOYED = 8;
+    QINGTUI_AUTH_FAILED = 9;
   }
   Result result = 1;
   int32 keep_alive = 2;
